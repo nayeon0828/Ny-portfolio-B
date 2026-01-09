@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="ico_reservation_allmenu" transform="translate(-16 -138)">
+    <rect id="area" width="32" height="32" transform="translate(16 138)" fill="none"/>
+    <g id="그룹_4" data-name="그룹 4" transform="translate(0 3.706)">
+      <rect id="사각형_465" data-name="사각형 465" width="14" height="1" transform="translate(25 156.294)" fill="#010101"/>
+      <path id="사각형_448" data-name="사각형 448" d="M3,1A2,2,0,0,0,1,3V13H19V3a2,2,0,0,0-2-2H3M3,0H17a3,3,0,0,1,3,3V14H0V3A3,3,0,0,1,3,0Z" transform="translate(22 147.294)" fill="#010101"/>
+      <path id="패스_7" data-name="패스 7" d="M3-1.706s3,3.647,3,5.2a2.907,2.907,0,0,1-3,2.8,2.907,2.907,0,0,1-3-2.8C0,1.941,3-1.706,3-1.706Z" transform="translate(29 140)" fill="#fff"/>
+      <path id="패스_7_-_윤곽선" data-name="패스 7 - 윤곽선" d="M3-.073c-.208.281-.441.6-.672.946C1.037,2.774,1,3.422,1,3.49a1.912,1.912,0,0,0,2,1.8,1.912,1.912,0,0,0,2-1.8c0-.067-.037-.713-1.319-2.605C3.447.539,3.211.212,3-.073M3-1.706s3,3.647,3,5.2a2.907,2.907,0,0,1-3,2.8,2.907,2.907,0,0,1-3-2.8C0,1.941,3-1.706,3-1.706Z" transform="translate(29 140)" fill="#010101"/>
+      <path id="사각형_458" data-name="사각형 458" d="M.5,0h23a.5.5,0,0,1,0,1H.5a.5.5,0,0,1,0-1Z" transform="translate(20 160.294)" fill="#010101"/>
+    </g>
+  </g>
+</svg>

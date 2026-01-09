@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <style>
+            .cls-1{fill:none}.cls-3{fill:#010101}
+        </style>
+    </defs>
+    <g id="ico_terms" transform="translate(-24 -146)">
+        <path id="area" d="M0 0H16V16H0z" class="cls-1" transform="translate(24 146)"/>
+        <g id="사각형_800" fill="#fff" stroke="#010101" transform="rotate(90 -53 93)">
+            <rect width="16" height="16" stroke="none" rx="2"/>
+            <rect width="15" height="15" x=".5" y=".5" class="cls-1" rx="1.5"/>
+        </g>
+        <path id="사각형_801" d="M0 0H8V1H0z" class="cls-3" transform="translate(28 152)"/>
+        <path id="사각형_802" d="M0 0H5V1H0z" class="cls-3" transform="translate(28 155)"/>
+    </g>
+</svg>

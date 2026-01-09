@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <style>
+            .cls-3{fill:#010101}
+        </style>
+    </defs>
+    <g id="ico_faq_allmenu" transform="translate(-24 -146)">
+        <path id="area" fill="none" d="M0 0H16V16H0z" transform="translate(24 146)"/>
+        <g id="패스_2488" fill="#fff" stroke="none">
+            <path d="M8.015 15.089l-1.21-1.915-.148-.233H3c-1.378 0-2.5-1.122-2.5-2.5V3C.5 1.622 1.622.5 3 .5h10c1.378 0 2.5 1.122 2.5 2.5v7.44c0 1.38-1.122 2.5-2.5 2.5H9.476l-.15.22-1.31 1.929z" transform="translate(24 146)"/>
+            <path fill="#010101" d="M3 1c-1.103 0-2 .897-2 2v7.44c0 1.104.897 2 2 2H6.932l.295.466.803 1.271.883-1.298.298-.438H13c1.103 0 2-.897 2-2V3c0-1.103-.897-2-2-2H3m0-1h10c1.657 0 3 1.343 3 3v7.44c0 1.658-1.343 3-3 3H9.74L8 16l-1.618-2.56H3c-1.657 0-3-1.342-3-3V3c0-1.657 1.343-3 3-3z" transform="translate(24 146)"/>
+        </g>
+        <g id="그룹_410">
+            <circle id="타원_111" cx="1" cy="1" r="1" class="cls-3" transform="translate(27.5 152)"/>
+            <circle id="타원_112" cx="1" cy="1" r="1" class="cls-3" transform="translate(31 152)"/>
+            <circle id="타원_113" cx="1" cy="1" r="1" class="cls-3" transform="translate(34.5 152)"/>
+        </g>
+    </g>
+</svg>
